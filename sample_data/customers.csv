@@ -1,0 +1,4 @@
+customer_id,customer_name,email,signup_date
+C001,Asha Patel,asha@example.com,2025-01-15
+C002,Liam Chen,liam@example.com,2025-03-02
+C003,Sara Khan,,2025-06-20
